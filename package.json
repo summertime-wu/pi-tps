@@ -20,6 +20,14 @@
     ],
     "image": "https://pic1.imgdb.cn/item/69f9fb66a5f82cd27f48c614.png"
   },
+  "omp": {
+    "extensions": [
+      "extensions/omp.ts"
+    ]
+  },
+  "scripts": {
+    "test": "bun test tests/"
+  },
   "peerDependencies": {
     "@mariozechner/pi-tui": "*",
     "@mariozechner/pi-coding-agent": "*"

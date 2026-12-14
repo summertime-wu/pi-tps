@@ -20,6 +20,12 @@ TPS (tokens per second) stats widget with waterfall trace visualization for [pi 
 pi install npm:pi-tps
 ```
 
+For [OMP](https://omp.sh) 19.4.1+, which removed the legacy `@mariozechner/pi-tui` component API:
+
+```bash
+omp plugin install npm:pi-tps
+```
+
 ## Usage
 
 The widget appears automatically in the pi TUI status bar.
